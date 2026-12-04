@@ -1,0 +1,41 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local datasets
+data/*
+!data/README.md
+
+# Dataset archives
+*.csv
+*.zip
+*.rar
+*.7z
+*.parquet
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+kaggle.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,4 @@
+pandas==2.2.3
+numpy==1.26.4
+ipykernel==7.4.0
+jupyter==1.1.1
