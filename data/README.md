@@ -1,4 +1,4 @@
-﻿# Dataset Setup
+# Dataset Setup
 
 The datasets used in this coursework originate from Kaggle competitions.
 
@@ -53,5 +53,11 @@ rules, dataset licenses, and access requirements.
 
 ## Scope
 
-The notebooks perform preliminary dataset exploration only.
-No predictive models are trained, and no competition submissions are generated.
+The Retail Return Risk notebook includes dataset
+exploration, preprocessing, classification,
+hyperparameter optimization, and model evaluation.
+
+The remaining notebooks currently focus on
+preliminary dataset exploration.
+
+No competition submissions are generated.

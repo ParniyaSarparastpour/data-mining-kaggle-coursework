@@ -1,4 +1,4 @@
-﻿# Data Mining Coursework — Kaggle Dataset Exploration
+# Data Mining Coursework — Kaggle Dataset Exploration
 
 An undergraduate Data Mining coursework portfolio covering four
 Kaggle-based dataset exploration tasks using Python, Pandas,
@@ -16,7 +16,7 @@ and Jupyter Notebooks.
 Islamic Azad University, Science and Research Branch  
 Tehran, Iran
 
-- Course: Data Mining
+- Course: Fundamentals of Data Mining
 - Academic level: Undergraduate
 - Year: 2026
 - Project type: Individual academic coursework
@@ -167,36 +167,74 @@ Open the desired notebook and execute its cells in order.
 Alternatively, open the notebooks using Visual Studio Code
 with the Python and Jupyter extensions installed.
 
+## Applied Data Mining: Retail Return Risk
+
+The retail return risk notebook extends dataset exploration
+to supervised binary classification, including:
+
+- Data quality diagnostics
+- Leakage-aware preprocessing
+- Stratified training and hold-out partitioning
+- Dummy Classifier
+- Decision Tree
+- K-Nearest Neighbors
+- Gaussian Naive Bayes
+- Linear Support Vector Machine
+- Hyperparameter optimization
+- Numerical convergence analysis
+- Computational performance evaluation
+
+### Experimental Summary
+
+| Metric | Result |
+|---|---:|
+| Labeled records | 200,000 |
+| Training partition | 160,000 |
+| Hold-out partition | 40,000 |
+| Processed features | 22 |
+| Evaluated model configurations | 9 |
+| Hyperparameter combinations | 45 |
+| Grid-search CV fits | 135 |
+
+The optimized Linear SVM was selected using
+cross-validation ROC-AUC before hold-out evaluation.
+
+The remaining notebooks currently document
+preliminary dataset exploration.
+
 ## Local Validation
 
-All four notebooks were executed locally with:
+The expanded Retail Return Risk notebook contains:
 
-- 30 executed code cells.
+- 140 notebook cells.
+- 95 executed code cells.
 - Zero recorded execution errors.
-- Zero empty code cells.
-- Valid Jupyter notebook structures.
-- No detected Windows absolute paths in the final path scan.
+- Successful final validation checks.
+- Successful numerical convergence of both final SVM models.
 
-Additional dataset checks were performed separately to verify
-record counts, missing values, date ranges, and selected
-dataset-specific statistics.
-
-These checks do not constitute a comprehensive data quality audit
-or an independent reproduction study.
+The remaining three notebooks contain 23 previously
+validated dataset-exploration code cells.
 
 ## Scope and Limitations
 
-This repository documents introductory academic coursework,
-not an end-to-end machine learning system.
+This repository documents undergraduate coursework
+and its applied data mining extensions.
 
-No predictive models, recommendation algorithms, forecasting
-models, or frequent pattern mining algorithms were implemented.
+The Retail Return Risk notebook includes supervised
+classification and comparative model evaluation.
 
-No model accuracy, predictive performance, or Kaggle leaderboard
-results are claimed.
+The remaining notebooks currently focus on
+preliminary dataset exploration.
 
-The absence of missing values or duplicate rows does not
-guarantee complete dataset quality.
+Predictive performance remains limited. The results
+do not establish external generalization or
+production readiness.
+
+Numerical convergence was verified for the final
+SVM fits, but not independently for every previous
+cross-validation fold.
+
+No Kaggle leaderboard results are claimed.
 
 ## Dataset Attribution
 
