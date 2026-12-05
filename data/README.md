@@ -57,7 +57,11 @@ The Retail Return Risk notebook includes dataset
 exploration, preprocessing, classification,
 hyperparameter optimization, and model evaluation.
 
-The remaining notebooks currently focus on
+The Horse Health Prediction notebook includes
+multiclass classification, group-aware validation,
+missing-value preprocessing, and model evaluation.
+
+The remaining two notebooks focus on
 preliminary dataset exploration.
 
 No competition submissions are generated.

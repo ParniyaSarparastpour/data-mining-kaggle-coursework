@@ -199,8 +199,32 @@ to supervised binary classification, including:
 The optimized Linear SVM was selected using
 cross-validation ROC-AUC before hold-out evaluation.
 
-The remaining notebooks currently document
-preliminary dataset exploration.
+The Horse Health Prediction notebook also includes applied multiclass classification.
+The remaining two notebooks focus on preliminary dataset exploration.
+
+## Applied Data Mining: Horse Health Prediction
+
+The notebook investigates multiclass prediction
+of horse health outcomes using supervised learning.
+
+| Metric | Result |
+|---|---:|
+| Labeled records | 988 |
+| Training partition | 803 |
+| Hold-out partition | 185 |
+| Encoded features | 123 |
+| Evaluated model configurations | 9 |
+| Cross-validation folds | 5 |
+| Selected model | Tuned SVM |
+| Hold-out Micro F1 | 0.6811 |
+| Hold-out Macro F1 | 0.6736 |
+| Hold-out Macro ROC-AUC | 0.8606 |
+
+Hospital identifiers are excluded from predictive
+features and used for group-aware data partitioning.
+
+The experiments represent academic classification
+analysis rather than a clinically validated system.
 
 ## Local Validation
 
@@ -212,7 +236,15 @@ The expanded Retail Return Risk notebook contains:
 - Successful final validation checks.
 - Successful numerical convergence of both final SVM models.
 
-The remaining three notebooks contain 23 previously
+The expanded Horse Health Prediction notebook contains:
+
+- 103 notebook cells.
+- 79 executed code cells.
+- Zero recorded execution errors.
+- Nine evaluated model configurations.
+- Successful final validation checks.
+
+The remaining two notebooks contain 16 previously
 validated dataset-exploration code cells.
 
 ## Scope and Limitations
@@ -223,7 +255,11 @@ and its applied data mining extensions.
 The Retail Return Risk notebook includes supervised
 classification and comparative model evaluation.
 
-The remaining notebooks currently focus on
+The Horse Health Prediction notebook includes
+group-aware data partitioning, multiclass classification,
+hyperparameter optimization, and feature importance analysis.
+
+The remaining two notebooks focus on
 preliminary dataset exploration.
 
 Predictive performance remains limited. The results
