@@ -51,6 +51,25 @@ to execute the original coursework notebooks.
 Users are responsible for complying with the applicable Kaggle competition
 rules, dataset licenses, and access requirements.
 
+## Time Series Forecasting Protocol
+
+- Training records: 2,974,158
+- Competition test records: 26,730
+- Historical period: January 1, 2013 - July 31, 2017
+- Competition forecast period: August 1-15, 2017
+- Forecast horizon: 15 days
+- Target variable: sales
+- Primary evaluation metric: RMSLE
+
+The labeled historical data support chronological
+model development and hold-out evaluation.
+
+The competition test dataset does not contain
+observed sales values and is not used to calculate
+hold-out performance metrics.
+
+Raw datasets remain excluded from the repository.
+
 ## Scope
 
 The Retail Return Risk notebook includes dataset
@@ -61,7 +80,12 @@ The Horse Health Prediction notebook includes
 multiclass classification, group-aware validation,
 missing-value preprocessing, and model evaluation.
 
-The remaining two notebooks focus on
+The Time Series Forecasting notebook includes
+retail sales analysis, temporal feature engineering,
+chronological validation, regression modeling,
+hyperparameter optimization, and forecast evaluation.
+
+The Song Recommender System notebook focuses on
 preliminary dataset exploration.
 
 No competition submissions are generated.

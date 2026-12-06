@@ -200,7 +200,8 @@ The optimized Linear SVM was selected using
 cross-validation ROC-AUC before hold-out evaluation.
 
 The Horse Health Prediction notebook also includes applied multiclass classification.
-The remaining two notebooks focus on preliminary dataset exploration.
+The Time Series Forecasting notebook includes chronological forecasting and comparative regression analysis.
+The Song Recommender System notebook focuses on preliminary dataset exploration.
 
 ## Applied Data Mining: Horse Health Prediction
 
@@ -226,6 +227,60 @@ features and used for group-aware data partitioning.
 The experiments represent academic classification
 analysis rather than a clinically validated system.
 
+## Applied Data Mining: Time Series Forecasting
+
+The notebook investigates retail sales forecasting
+using historical sales, calendar information,
+and promotional features.
+
+### Methodology
+
+- Data quality and temporal consistency analysis
+- Sales distribution and logarithmic transformation
+- Chronological training and validation
+- Historical Mean baseline
+- Seasonal Naive forecasting
+- Ordinary Least Squares regression
+- Ridge regression
+- K-Nearest Neighbors regression
+- Histogram Gradient Boosting
+- Hyperparameter optimization
+- Permutation feature importance
+- Forecast error analysis
+- Computational performance evaluation
+
+### Experimental Summary
+
+| Metric | Result |
+|---|---:|
+| Labeled records | 2,974,158 |
+| Competition test records | 26,730 |
+| Stores | 54 |
+| Product families | 33 |
+| Forecast horizon | 15 days |
+| Hold-out records | 26,730 |
+| Evaluated configurations | 10 |
+| Selected model | Tuned Histogram Gradient Boosting |
+| Hold-out RMSLE | 0.400694 |
+| Hold-out MAE | 59.80 |
+| Hold-out R2 | 0.97104 |
+| Hold-out WAPE | 12.73% |
+| RMSLE reduction vs. 21-day reference | 25.97% |
+
+The forecasting protocol preserves chronological
+separation between training, validation, and hold-out
+observations.
+
+Historical sales features are constructed using
+information available before the forecast origin.
+
+Future promotional information is assumed to be
+available at prediction time.
+
+The results represent local academic experiments,
+not Kaggle leaderboard performance or independently
+validated production forecasts.
+
 ## Local Validation
 
 The expanded Retail Return Risk notebook contains:
@@ -244,8 +299,17 @@ The expanded Horse Health Prediction notebook contains:
 - Nine evaluated model configurations.
 - Successful final validation checks.
 
-The remaining two notebooks contain 16 previously
-validated dataset-exploration code cells.
+The Time Series Forecasting notebook contains:
+
+- 100 notebook cells.
+- 60 executed code cells.
+- Zero recorded execution errors.
+- Ten evaluated forecasting configurations.
+- Successful forecast window and metric validation checks.
+- Dataset SHA-256 checksums.
+
+The Song Recommender System notebook documents
+preliminary dataset exploration.
 
 ## Scope and Limitations
 
@@ -259,7 +323,12 @@ The Horse Health Prediction notebook includes
 group-aware data partitioning, multiclass classification,
 hyperparameter optimization, and feature importance analysis.
 
-The remaining two notebooks focus on
+The Time Series Forecasting notebook includes
+chronological validation, temporal feature engineering,
+regression modeling, hyperparameter optimization,
+and forecast error analysis.
+
+The Song Recommender System notebook focuses on
 preliminary dataset exploration.
 
 Predictive performance remains limited. The results
