@@ -34,6 +34,37 @@ The experimental workflows include data quality assessment,
 preprocessing, model development, hyperparameter selection,
 validation, error analysis, and computational evaluation.
 
+## Academic Portfolio and Documentation
+
+The complete academic portfolio includes 20 technical reports
+in English and Persian, covering data engineering fundamentals,
+pandas, and four applied data mining projects.
+
+The reports complement the computational notebooks through
+mathematical foundations, methodological explanations,
+experimental analysis, visualizations, and discussion of limitations.
+
+### Portfolio Access
+
+- [Complete Academic Portfolio](https://drive.google.com/drive/folders/1h4CIttBRQCwRwRlI8iNlqU2CtVIkj6fD?usp=sharing)
+- [Coursework Overview (PDF)](https://drive.google.com/file/d/1yA5CSUZxTdnu-eoVc6Mjm8NkG-PjbtoJ/view?usp=drive_link)
+- [Data Engineering Fundamentals](https://drive.google.com/drive/folders/1SLsSowTnXDw4q_1Jw09HB2KSMSuvXxT3?usp=drive_link)
+- [Pandas Fundamentals](https://drive.google.com/drive/folders/1erfEz0osYtC1tgr1T52WlXF4dgSKMkcz?usp=drive_link)
+- [Applied Data Mining Reports](https://drive.google.com/drive/folders/1A85PsOj5J22-WJXrxbGVNtGSfk18OTsU?usp=drive_link)
+
+### Project Documentation and Source Code
+
+| Project | Problem Domain | Source Code | Technical Reports |
+|---|---|---|---|
+| Retail Return Risk | Binary Classification | [Notebook](notebooks/01_Retail_Return_Risk.ipynb) | [EN / FA Reports](https://drive.google.com/drive/folders/1_8u9_ThibU0q5VoEaTdaWm1pbzlOMNBG?usp=drive_link) |
+| Horse Health Prediction | Multiclass Classification | [Notebook](notebooks/02_Horse_Health_Prediction.ipynb) | [EN / FA Reports](https://drive.google.com/drive/folders/1uvC45RpWKcUv867llIlEdYdQG61iagks?usp=sharing) |
+| Time Series Forecasting | Regression and Forecasting | [Notebook](notebooks/03_Time_Series_Forecasting.ipynb) | [EN / FA Reports](https://drive.google.com/drive/folders/1EW2mQG_xfikI3K2su7v7zmajOncnLaQt?usp=drive_link) |
+| Song Recommender System | Clustering and Collaborative Filtering | [Notebook](notebooks/04_Song_Recommender_System.ipynb) | [EN / FA Reports](https://drive.google.com/drive/folders/1QV8JQJa-3AOMYQ7WwGbhyg8YqmYb8fXU?usp=drive_link) |
+
+The documentation represents individual undergraduate academic
+coursework and applied machine learning experiments. It does not
+constitute peer-reviewed research publications.
+
 ## Coursework Notebooks
 
 | Notebook | Problem domain | Target |
