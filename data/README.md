@@ -45,8 +45,9 @@ Place the downloaded CSV files in their corresponding directories:
             train.csv
             test.csv
 
-Additional competition files may be stored locally but are not required
-to execute the original coursework notebooks.
+Additional competition files may be stored locally.
+Consult each notebook for optional supporting data files
+and dataset-specific configuration.
 
 Users are responsible for complying with the applicable Kaggle competition
 rules, dataset licenses, and access requirements.
@@ -70,6 +71,34 @@ hold-out performance metrics.
 
 Raw datasets remain excluded from the repository.
 
+## Song Recommender System Protocol
+
+- Labeled interactions: 5,318,229
+- Competition test interactions: 1,063,645
+- Unique users: 755,695
+- Unique songs: 185,615
+- Rating range: 1-10
+- Target variable: rating
+- Primary prediction metric: RMSE
+- Training partition: 80%
+- Validation partition: 10%
+- Hold-out partition: 10%
+- Random seed: 42
+
+User and song identifiers represent categorical identities.
+
+Sparse matrix representations are used to handle the
+large user-item interaction space efficiently.
+
+The labeled interactions support model development,
+validation, and independent hold-out evaluation within
+the supplied dataset.
+
+The competition test dataset does not contain observed
+ratings and is not used to calculate hold-out metrics.
+
+Raw datasets remain excluded from the repository.
+
 ## Scope
 
 The Retail Return Risk notebook includes dataset
@@ -85,7 +114,9 @@ retail sales analysis, temporal feature engineering,
 chronological validation, regression modeling,
 hyperparameter optimization, and forecast evaluation.
 
-The Song Recommender System notebook focuses on
-preliminary dataset exploration.
+The Song Recommender System notebook includes
+data quality assessment, behavioral clustering,
+dimensionality reduction, collaborative rating prediction,
+and computational evaluation.
 
-No competition submissions are generated.
+No Kaggle leaderboard results are claimed.

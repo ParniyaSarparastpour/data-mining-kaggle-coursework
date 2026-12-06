@@ -1,8 +1,8 @@
-# Data Mining Coursework — Kaggle Dataset Exploration
+# Applied Data Mining - Academic Coursework Portfolio
 
 An undergraduate Data Mining coursework portfolio covering four
-Kaggle-based dataset exploration tasks using Python, Pandas,
-and Jupyter Notebooks.
+applied machine learning and data mining projects using Python,
+Pandas, Scikit-learn, and Jupyter Notebooks.
 
 ![Python](https://img.shields.io/badge/Python-3.11.9-3776AB)
 ![Pandas](https://img.shields.io/badge/Pandas-2.2.3-150458)
@@ -23,16 +23,16 @@ Tehran, Iran
 
 ## Project Overview
 
-This repository presents four dataset exploration exercises
-completed as part of an undergraduate Data Mining course.
+This repository presents four applied data mining projects
+completed within an undergraduate Data Mining course.
 
-The coursework focuses on understanding dataset structures,
-feature types, missing values, target variables, and different
-machine learning problem formulations.
+The projects cover binary classification, multiclass
+classification, time series forecasting, clustering,
+dimensionality reduction, and recommendation systems.
 
-The original coursework has been reorganized to improve
-documentation, portability, readability, and reproducibility
-while preserving its introductory analytical scope.
+The experimental workflows include data quality assessment,
+preprocessing, model development, hyperparameter selection,
+validation, error analysis, and computational evaluation.
 
 ## Coursework Notebooks
 
@@ -102,6 +102,15 @@ were inspected across the four datasets during local validation.
 - Reproducible notebook organization
 - Understanding classification, regression, time series,
   and recommendation problem formulations
+
+- Leakage-aware model validation
+- Temporal feature engineering
+- Supervised model optimization
+- Unsupervised learning and cluster analysis
+- Linear and nonlinear dimensionality reduction
+- Collaborative filtering and sparse matrix computation
+- Computational performance analysis
+- Experimental reproducibility
 
 ## Repository Structure
 
@@ -201,7 +210,7 @@ cross-validation ROC-AUC before hold-out evaluation.
 
 The Horse Health Prediction notebook also includes applied multiclass classification.
 The Time Series Forecasting notebook includes chronological forecasting and comparative regression analysis.
-The Song Recommender System notebook focuses on preliminary dataset exploration.
+The Song Recommender System notebook includes clustering, dimensionality reduction, and collaborative rating prediction.
 
 ## Applied Data Mining: Horse Health Prediction
 
@@ -281,6 +290,75 @@ The results represent local academic experiments,
 not Kaggle leaderboard performance or independently
 validated production forecasts.
 
+## Applied Data Mining: Song Recommender System
+
+The notebook investigates large-scale user-song interactions,
+unsupervised behavioral analysis, and numerical rating prediction.
+
+### Methodology
+
+- Data quality and duplicate interaction analysis
+- Rating distribution and interaction sparsity analysis
+- Behavioral user profiling
+- Feature standardization
+- K-Means clustering
+- DBSCAN clustering
+- Agglomerative clustering with Ward linkage
+- Elbow and K-distance analysis
+- Hierarchical dendrogram visualization
+- Silhouette and cluster stability evaluation
+- Principal Component Analysis (PCA)
+- t-Distributed Stochastic Neighbor Embedding (t-SNE)
+- Sparse user-item matrix representation
+- Global, user, and item mean baselines
+- Regularized bias modeling
+- Residual Singular Value Decomposition (SVD)
+- Cold-start and prediction error analysis
+- Computational performance evaluation
+
+### Experimental Summary
+
+| Metric | Result |
+|---|---:|
+| Labeled interactions | 5,318,229 |
+| Competition test interactions | 1,063,645 |
+| Unique users | 755,695 |
+| Unique songs | 185,615 |
+| Training interactions | 4,254,583 |
+| Validation interactions | 531,823 |
+| Hold-out interactions | 531,823 |
+| Evaluated prediction configurations | 10 |
+| Selected model | Regularized Item Mean |
+| Hold-out RMSE | 1.705215 |
+| Hold-out MAE | 1.382710 |
+| Hold-out MSE | 2.907757 |
+| Hold-out R2 | 0.029821 |
+| RMSE reduction vs. Global Mean | 1.50% |
+
+### Unsupervised Learning Results
+
+| Method | Result |
+|---|---:|
+| Behavioral K-Means Silhouette | 0.38295 |
+| Behavioral DBSCAN Silhouette | 0.46637 |
+| Behavioral Agglomerative Silhouette | 0.34458 |
+| Behavioral PCA explained variance | 83.17% |
+| Behavioral t-SNE trustworthiness | 0.99526 |
+
+The rating prediction model is selected using validation
+performance before final hold-out evaluation.
+
+Numerical user and song identifiers are treated as categorical
+identities rather than meaningful behavioral distances.
+Behavioral clustering uses aggregated user interaction features.
+
+The selected model provides a modest improvement over the
+global mean baseline. Predictive performance remains limited
+by factors including extreme interaction sparsity.
+
+The experiments evaluate explicit rating prediction rather
+than production-level personalized ranking.
+
 ## Local Validation
 
 The expanded Retail Return Risk notebook contains:
@@ -308,8 +386,16 @@ The Time Series Forecasting notebook contains:
 - Successful forecast window and metric validation checks.
 - Dataset SHA-256 checksums.
 
-The Song Recommender System notebook documents
-preliminary dataset exploration.
+The Song Recommender System notebook contains:
+
+- 38 notebook cells.
+- 25 executed code cells.
+- Zero recorded execution errors.
+- Three clustering algorithms.
+- Two dimensionality reduction methods.
+- Ten evaluated rating prediction configurations.
+- Successful final validation checks.
+- Dataset SHA-256 checksums.
 
 ## Scope and Limitations
 
@@ -328,8 +414,10 @@ chronological validation, temporal feature engineering,
 regression modeling, hyperparameter optimization,
 and forecast error analysis.
 
-The Song Recommender System notebook focuses on
-preliminary dataset exploration.
+The Song Recommender System notebook includes
+behavioral user profiling, clustering, dimensionality
+reduction, collaborative rating prediction, cold-start
+analysis, and computational performance evaluation.
 
 Predictive performance remains limited. The results
 do not establish external generalization or
@@ -353,8 +441,9 @@ applicable competition rules and dataset terms.
 ## Academic Context
 
 This repository forms part of an individual academic portfolio
-demonstrating foundational experience in Data Mining,
-data exploration, and Python-based data analysis.
+demonstrating practical experience in supervised learning,
+unsupervised learning, time series forecasting, recommendation
+systems, and reproducible machine learning experimentation.
 
 It complements more advanced machine learning and software
 engineering projects in the author's academic portfolio.
